@@ -1,0 +1,11 @@
+{
+  "gui.tfc_atlas_geology.mode.terrain": "Terrain",
+  "gui.tfc_atlas_geology.mode.geology": "Geology",
+  "gui.tfc_atlas_geology.mode.temperature": "Temperature",
+  "gui.tfc_atlas_geology.mode.rainfall": "Rainfall",
+  "gui.tfc_atlas_geology.reset": "Center",
+  "gui.tfc_atlas_geology.legend.geology": "Surface Rock Layers",
+  "gui.tfc_atlas_geology.legend.temperature": "Avg Temp (°C)",
+  "gui.tfc_atlas_geology.legend.rainfall": "Rainfall (mm)",
+  "gui.tfc_atlas_geology.controls": "Drag: Pan | Scroll: Zoom"
+}

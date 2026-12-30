@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="tfc_atlas_geology"
+version="1.1.0"
+displayName="TFC Atlas Geology"
+description='''Adds Geology, Temperature, and Rainfall layers with zoom and panning to Map Atlases using TerraFirmaCraft world generation.'''
+
+[[dependencies.tfc_atlas_geology]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tfc_atlas_geology]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tfc_atlas_geology]]
+    modId="tfc"
+    mandatory=true
+    versionRange="[3.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.tfc_atlas_geology]]
+    modId="map_atlases"
+    mandatory=true
+    versionRange="[5.0,)"
+    ordering="AFTER"
+    side="BOTH"
