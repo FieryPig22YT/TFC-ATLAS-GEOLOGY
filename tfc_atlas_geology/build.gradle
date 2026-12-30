@@ -52,8 +52,10 @@ repositories {
 dependencies {
     minecraft 'net.minecraftforge:forge:1.20.1-47.3.0'
 
-    // Drop TerraFirmaCraft, Map Atlases, and Moonlight Lib 1.20.1 Forge jars into libs/
-    implementation fg.deobf(fileTree(dir: 'libs', include: ['*.jar']))
+    // Downloaded automatically from CurseMaven during the build
+    implementation fg.deobf("curse.maven:terrafirmacraft-302973:9510317")
+    implementation fg.deobf("curse.maven:map-atlases-forge-519759:5357964")
+    implementation fg.deobf("curse.maven:selene-499980:6838882")
 }
 
 tasks.named('jar', Jar).configure {
